@@ -1,0 +1,15 @@
+{
+	"name": "vaibhav-miusage",
+	"version": "1.0.0",
+	"description": "Gutenberg block build scripts for Vaibhav Miusage Data plugin.",
+	"private": true,
+	"scripts": {
+		"build": "wp-scripts build blocks/data-table/index.js blocks/data-table/view.js --output-path=build/blocks/data-table && node scripts/copy-block-json.js",
+		"start": "wp-scripts start blocks/data-table/index.js blocks/data-table/view.js --output-path=build/blocks/data-table",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js blocks/data-table"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0"
+	}
+}

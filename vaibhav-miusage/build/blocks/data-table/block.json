@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "vaibhav-miusage/data-table",
+	"version": "1.0.0",
+	"title": "Vaibhav Miusage Data Table",
+	"category": "widgets",
+	"icon": "database-view",
+	"description": "Display cached Miusage API data in a table with configurable columns.",
+	"keywords": [ "miusage", "table", "data", "api" ],
+	"textdomain": "vaibhav-miusage",
+	"attributes": {
+		"showColumns": {
+			"type": "object",
+			"default": {
+				"id": true,
+				"fname": true,
+				"lname": true,
+				"email": true,
+				"date": true
+			}
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "file:./index.js",
+	"viewScript": "file:./view.js",
+	"style": "file:./style-index.css"
+}

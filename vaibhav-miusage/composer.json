@@ -1,0 +1,22 @@
+{
+	"name": "vaibhav/vaibhav-miusage",
+	"description": "WordPress plugin that retrieves and caches Miusage API data.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"authors": [
+		{
+			"name": "Vaibhav"
+		}
+	],
+	"require": {
+		"php": ">=7.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"Vaibhav\\Miusage\\": "src/"
+		}
+	},
+	"config": {
+		"sort-packages": true
+	}
+}
